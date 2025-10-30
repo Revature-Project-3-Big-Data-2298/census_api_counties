@@ -1,0 +1,157 @@
+Year,Level,State,Total_Population
+2000,State,California,33871648
+2000,State,Texas,20851820
+2000,State,New York,18976457
+2000,State,Florida,15982378
+2000,State,Illinois,12419293
+2000,State,Pennsylvania,12281054
+2000,State,Ohio,11353140
+2000,State,Michigan,9938444
+2000,State,New Jersey,8414350
+2000,State,Georgia,8186453
+2000,State,North Carolina,8049313
+2000,State,Virginia,7078515
+2000,State,Massachusetts,6349097
+2000,State,Indiana,6080485
+2000,State,Washington,5894121
+2000,State,Tennessee,5689283
+2000,State,Missouri,5595211
+2000,State,Wisconsin,5363675
+2000,State,Maryland,5296486
+2000,State,Arizona,5130632
+2000,State,Minnesota,4919479
+2000,State,Louisiana,4468976
+2000,State,Alabama,4447100
+2000,State,Colorado,4301261
+2000,State,Kentucky,4041769
+2000,State,South Carolina,4012012
+2000,State,Puerto Rico,3808610
+2000,State,Oklahoma,3450654
+2000,State,Oregon,3421399
+2000,State,Connecticut,3405565
+2000,State,Iowa,2926324
+2000,State,Mississippi,2844658
+2000,State,Kansas,2688418
+2000,State,Arkansas,2673400
+2000,State,Utah,2233169
+2000,State,Nevada,1998257
+2000,State,New Mexico,1819046
+2000,State,West Virginia,1808344
+2000,State,Nebraska,1711263
+2000,State,Idaho,1293953
+2000,State,Maine,1274923
+2000,State,New Hampshire,1235786
+2000,State,Hawaii,1211537
+2000,State,Rhode Island,1048319
+2000,State,Montana,902195
+2000,State,Delaware,783600
+2000,State,South Dakota,754844
+2000,State,North Dakota,642200
+2000,State,Alaska,626932
+2000,State,Vermont,608827
+2000,State,District of Columbia,572059
+2000,State,Wyoming,493782
+2010,State,California,37253956
+2010,State,Texas,25145561
+2010,State,New York,19378102
+2010,State,Florida,18801310
+2010,State,Illinois,12830632
+2010,State,Pennsylvania,12702379
+2010,State,Ohio,11536504
+2010,State,Michigan,9883640
+2010,State,Georgia,9687653
+2010,State,North Carolina,9535483
+2010,State,New Jersey,8791894
+2010,State,Virginia,8001024
+2010,State,Washington,6724540
+2010,State,Massachusetts,6547629
+2010,State,Indiana,6483802
+2010,State,Arizona,6392017
+2010,State,Tennessee,6346105
+2010,State,Missouri,5988927
+2010,State,Maryland,5773552
+2010,State,Wisconsin,5686986
+2010,State,Minnesota,5303925
+2010,State,Colorado,5029196
+2010,State,Alabama,4779736
+2010,State,South Carolina,4625364
+2010,State,Louisiana,4533372
+2010,State,Kentucky,4339367
+2010,State,Oregon,3831074
+2010,State,Oklahoma,3751351
+2010,State,Puerto Rico,3725789
+2010,State,Connecticut,3574097
+2010,State,Iowa,3046355
+2010,State,Mississippi,2967297
+2010,State,Arkansas,2915918
+2010,State,Kansas,2853118
+2010,State,Utah,2763885
+2010,State,Nevada,2700551
+2010,State,New Mexico,2059179
+2010,State,West Virginia,1852994
+2010,State,Nebraska,1826341
+2010,State,Idaho,1567582
+2010,State,Hawaii,1360301
+2010,State,Maine,1328361
+2010,State,New Hampshire,1316470
+2010,State,Rhode Island,1052567
+2010,State,Montana,989415
+2010,State,Delaware,897934
+2010,State,South Dakota,814180
+2010,State,Alaska,710231
+2010,State,North Dakota,672591
+2010,State,Vermont,625741
+2010,State,District of Columbia,601723
+2010,State,Wyoming,563626
+2020,State,California,39538223
+2020,State,Texas,29145505
+2020,State,Florida,21538187
+2020,State,New York,20201249
+2020,State,Pennsylvania,13002700
+2020,State,Illinois,12812508
+2020,State,Ohio,11799448
+2020,State,Georgia,10711908
+2020,State,North Carolina,10439388
+2020,State,Michigan,10077331
+2020,State,New Jersey,9288994
+2020,State,Virginia,8631393
+2020,State,Washington,7705281
+2020,State,Arizona,7151502
+2020,State,Massachusetts,7029917
+2020,State,Tennessee,6910840
+2020,State,Indiana,6785528
+2020,State,Maryland,6177224
+2020,State,Missouri,6154913
+2020,State,Wisconsin,5893718
+2020,State,Colorado,5773714
+2020,State,Minnesota,5706494
+2020,State,South Carolina,5118425
+2020,State,Alabama,5024279
+2020,State,Louisiana,4657757
+2020,State,Kentucky,4505836
+2020,State,Oregon,4237256
+2020,State,Oklahoma,3959353
+2020,State,Connecticut,3605944
+2020,State,Puerto Rico,3285874
+2020,State,Utah,3271616
+2020,State,Iowa,3190369
+2020,State,Nevada,3104614
+2020,State,Arkansas,3011524
+2020,State,Mississippi,2961279
+2020,State,Kansas,2937880
+2020,State,New Mexico,2117522
+2020,State,Nebraska,1961504
+2020,State,Idaho,1839106
+2020,State,West Virginia,1793716
+2020,State,Hawaii,1455271
+2020,State,New Hampshire,1377529
+2020,State,Maine,1362359
+2020,State,Rhode Island,1097379
+2020,State,Montana,1084225
+2020,State,Delaware,989948
+2020,State,South Dakota,886667
+2020,State,North Dakota,779094
+2020,State,Alaska,733391
+2020,State,District of Columbia,689545
+2020,State,Vermont,643077
+2020,State,Wyoming,576851
