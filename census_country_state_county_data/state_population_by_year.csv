@@ -1,0 +1,154 @@
+Year,State,Region,Total_Population
+2000,Illinois,Midwest,12419293
+2010,Illinois,Midwest,12830632
+2020,Illinois,Midwest,12812508
+2000,Indiana,Midwest,6080485
+2010,Indiana,Midwest,6483802
+2020,Indiana,Midwest,6785528
+2000,Iowa,Midwest,2926324
+2010,Iowa,Midwest,3046355
+2020,Iowa,Midwest,3190369
+2000,Kansas,Midwest,2688418
+2010,Kansas,Midwest,2853118
+2020,Kansas,Midwest,2937880
+2000,Michigan,Midwest,9938444
+2010,Michigan,Midwest,9883640
+2020,Michigan,Midwest,10077331
+2000,Minnesota,Midwest,4919479
+2010,Minnesota,Midwest,5303925
+2020,Minnesota,Midwest,5706494
+2000,Missouri,Midwest,5595211
+2010,Missouri,Midwest,5988927
+2020,Missouri,Midwest,6154913
+2000,Nebraska,Midwest,1711263
+2010,Nebraska,Midwest,1826341
+2020,Nebraska,Midwest,1961504
+2000,North Dakota,Midwest,642200
+2010,North Dakota,Midwest,672591
+2020,North Dakota,Midwest,779094
+2000,Ohio,Midwest,11353140
+2010,Ohio,Midwest,11536504
+2020,Ohio,Midwest,11799448
+2000,South Dakota,Midwest,754844
+2010,South Dakota,Midwest,814180
+2020,South Dakota,Midwest,886667
+2000,Wisconsin,Midwest,5363675
+2010,Wisconsin,Midwest,5686986
+2020,Wisconsin,Midwest,5893718
+2000,Connecticut,Northeast,3405565
+2010,Connecticut,Northeast,3574097
+2020,Connecticut,Northeast,3605944
+2000,Maine,Northeast,1274923
+2010,Maine,Northeast,1328361
+2020,Maine,Northeast,1362359
+2000,Massachusetts,Northeast,6349097
+2010,Massachusetts,Northeast,6547629
+2020,Massachusetts,Northeast,7029917
+2000,New Hampshire,Northeast,1235786
+2010,New Hampshire,Northeast,1316470
+2020,New Hampshire,Northeast,1377529
+2000,New Jersey,Northeast,8414350
+2010,New Jersey,Northeast,8791894
+2020,New Jersey,Northeast,9288994
+2000,New York,Northeast,18976457
+2010,New York,Northeast,19378102
+2020,New York,Northeast,20201249
+2000,Pennsylvania,Northeast,12281054
+2010,Pennsylvania,Northeast,12702379
+2020,Pennsylvania,Northeast,13002700
+2000,Rhode Island,Northeast,1048319
+2010,Rhode Island,Northeast,1052567
+2020,Rhode Island,Northeast,1097379
+2000,Vermont,Northeast,608827
+2010,Vermont,Northeast,625741
+2020,Vermont,Northeast,643077
+2000,Alabama,South,4447100
+2010,Alabama,South,4779736
+2020,Alabama,South,5024279
+2000,Arkansas,South,2673400
+2010,Arkansas,South,2915918
+2020,Arkansas,South,3011524
+2000,Delaware,South,783600
+2010,Delaware,South,897934
+2020,Delaware,South,989948
+2000,District of Columbia,South,572059
+2010,District of Columbia,South,601723
+2020,District of Columbia,South,689545
+2000,Florida,South,15982378
+2010,Florida,South,18801310
+2020,Florida,South,21538187
+2000,Georgia,South,8186453
+2010,Georgia,South,9687653
+2020,Georgia,South,10711908
+2000,Kentucky,South,4041769
+2010,Kentucky,South,4339367
+2020,Kentucky,South,4505836
+2000,Louisiana,South,4468976
+2010,Louisiana,South,4533372
+2020,Louisiana,South,4657757
+2000,Maryland,South,5296486
+2010,Maryland,South,5773552
+2020,Maryland,South,6177224
+2000,Mississippi,South,2844658
+2010,Mississippi,South,2967297
+2020,Mississippi,South,2961279
+2000,North Carolina,South,8049313
+2010,North Carolina,South,9535483
+2020,North Carolina,South,10439388
+2000,Oklahoma,South,3450654
+2010,Oklahoma,South,3751351
+2020,Oklahoma,South,3959353
+2000,South Carolina,South,4012012
+2010,South Carolina,South,4625364
+2020,South Carolina,South,5118425
+2000,Tennessee,South,5689283
+2010,Tennessee,South,6346105
+2020,Tennessee,South,6910840
+2000,Texas,South,20851820
+2010,Texas,South,25145561
+2020,Texas,South,29145505
+2000,Virginia,South,7078515
+2010,Virginia,South,8001024
+2020,Virginia,South,8631393
+2000,West Virginia,South,1808344
+2010,West Virginia,South,1852994
+2020,West Virginia,South,1793716
+2000,Alaska,West,626932
+2010,Alaska,West,710231
+2020,Alaska,West,733391
+2000,Arizona,West,5130632
+2010,Arizona,West,6392017
+2020,Arizona,West,7151502
+2000,California,West,33871648
+2010,California,West,37253956
+2020,California,West,39538223
+2000,Colorado,West,4301261
+2010,Colorado,West,5029196
+2020,Colorado,West,5773714
+2000,Hawaii,West,1211537
+2010,Hawaii,West,1360301
+2020,Hawaii,West,1455271
+2000,Idaho,West,1293953
+2010,Idaho,West,1567582
+2020,Idaho,West,1839106
+2000,Montana,West,902195
+2010,Montana,West,989415
+2020,Montana,West,1084225
+2000,Nevada,West,1998257
+2010,Nevada,West,2700551
+2020,Nevada,West,3104614
+2000,New Mexico,West,1819046
+2010,New Mexico,West,2059179
+2020,New Mexico,West,2117522
+2000,Oregon,West,3421399
+2010,Oregon,West,3831074
+2020,Oregon,West,4237256
+2000,Utah,West,2233169
+2010,Utah,West,2763885
+2020,Utah,West,3271616
+2000,Washington,West,5894121
+2010,Washington,West,6724540
+2020,Washington,West,7705281
+2000,Wyoming,West,493782
+2010,Wyoming,West,563626
+2020,Wyoming,West,576851
